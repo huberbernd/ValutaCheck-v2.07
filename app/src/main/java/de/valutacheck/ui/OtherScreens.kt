@@ -2086,10 +2086,10 @@ fun ChartScreen(
                 Box(
                     Modifier
                         .fillMaxWidth()
-                        .height(300.dp)
+                        .height(295.dp)   // v2.81: unten gleicher Abstand wie oben (5 dp weniger)
                         .clip(RoundedCornerShape(14.dp))
                         .background(AppColors.RowDark)
-                        .padding(12.dp),
+                        .padding(start = 12.dp, end = 12.dp, top = 12.dp, bottom = 7.dp),
                     contentAlignment = Alignment.Center
                 ) {
                     when {
@@ -2194,10 +2194,10 @@ fun ChartScreen(
             Box(
                 Modifier
                     .fillMaxWidth()
-                    .height(300.dp)
+                    .height(295.dp)   // v2.81: unten gleicher Abstand wie oben (5 dp weniger)
                     .clip(RoundedCornerShape(14.dp))
                     .background(AppColors.RowDark)
-                    .padding(12.dp),
+                    .padding(start = 12.dp, end = 12.dp, top = 12.dp, bottom = 7.dp),
                 contentAlignment = Alignment.Center
             ) {
                 when {
